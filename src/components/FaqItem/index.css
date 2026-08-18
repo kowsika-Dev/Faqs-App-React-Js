@@ -1,0 +1,30 @@
+/* Write your code here. */
+.list-items {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #9aa5b1;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+.list-type {
+  list-style-type: none;
+}
+
+.question-button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.plus-minus-image {
+  height: 20px;
+}
